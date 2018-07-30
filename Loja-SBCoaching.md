@@ -11,7 +11,7 @@ Antes de você adicionar produtos ao catálogo, é necessário que você configu
 #### Passo 1 - Crie uma Root Category
 1. Faça login no painel administrativo através do endereço: https://loja.sbcoaching.com.br/admin
 2. Vá para **Catalog -> Categories -> Add Root Category**
-[imagem - add_category122]
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/add_category122.jpg)
 
 Então, complete os campos obrigatórios em **General Information**
 * **Enable Category** - Selecione **Yes** para utilizar esta categoria
@@ -50,7 +50,7 @@ Complete os seguintes campos obrigatórios em **General Information**
 * **Include in Menu** - Selecione **Yes** se você quiser que esta categoria seja mostrada no menu
 
 ### Como fazer upload para uma categoria (**Category Image**)
-[category_image]
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/category_image.jpg)
 
 1. Faça login no painel administrativo da loja
 
@@ -59,6 +59,6 @@ Complete os seguintes campos obrigatórios em **General Information**
 3. Selecione a categoria que deseja alterar ou inserir a imagem
 
 4. Vá em **Content -> Category Image -> Upload**
-[set_category_image]
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_category_image.jpg)
 
 5. Clique em **Save**
