@@ -12,15 +12,15 @@ Para resolver esse problema siga as instruções abaixo:
 
 ### 1)Clique no símbolo indicado pela círculo.
 
-         #Aqui vem uma Imagem(oasis-popup1.png)
+         ![oasis1](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/oasis_popup/oasis-popup1.png)
 
 ### 2)Quando abrir a janela de pop-ups bloqueados, clique em “Sempre mostrar pop-ups de http://172.16.0.248”.
 
-        #Aqui vem uma Imagem(oasis-popup2.png)
+        ![oasis2](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/oasis_popup/oasis-popup2.png)
 
 ### 3)Clique em “CONCLUÍDO”.
 
-        #Aqui vem uma Imagem(oasis-popup3.png)
+       ![oasis3](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/oasis_popup/oasis-popup3.png)
 
 
 Após isso refaça os passos para abrir um chamado e pronto!!!!
