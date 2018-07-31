@@ -62,3 +62,25 @@ Complete os seguintes campos obrigatórios em **General Information**
 ![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_category_image.jpg)
 
 5. Clique em **Save**
+
+# Como Trocar o logo e a mensagem de boas vindas
+
+1. Abra o painel de administração e acesse **Content->Design->Configuration->Selecione a loja instalada**
+[scoe]
+2. Clique em **Header**
+[upload_logo2]
+* Em **Logo Image**: Clique em **Browse** para fazer o upload da imagem
+* É possível configurar as dimensões em **Logo Image Width, Logo Image Height**
+* Insira um texto em **Logo Image Alt**
+* A mensagem de boas vindas é inserida em **Welcome Text** 
+
+* Clique em **Save Configuration** para concluir a edição
+
+
+# Como adicionar novos produtos
+
+1. Faça login no painel administrativo
+2. Vá em **Catalog->Products->Add Product**
+3. Certifique-se de preencher Product Name, SKU, Price - Estes são campos obrigatórios nesta aba
+[add_p12.jpg]
+Enable Product - Selecione Yes
