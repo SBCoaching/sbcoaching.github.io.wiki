@@ -1,5 +1,3 @@
-`metacharset = "utf-8"`
-
 # TELA BRANCA AO TENTAR ABRIR CHAMADOS NO OASIS
 
 
@@ -7,8 +5,27 @@
 
 Veja que no canto superior direito aparece ao lado da estrela de favoritos uma caixinha com um “X”. 
 
-# Aqui vem uma Imagem
+       ![alt text](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/oasis_popup/oasis-popup-intro.png)
 
 
-Para resolver esse problema siga as instruções abaixo
+Para resolver esse problema siga as instruções abaixo:
+
+### 1)Clique no símbolo indicado pela círculo.
+
+         #Aqui vem uma Imagem(oasis-popup1.png)
+
+### 2)Quando abrir a janela de pop-ups bloqueados, clique em “Sempre mostrar pop-ups de http://172.16.0.248”.
+
+        #Aqui vem uma Imagem(oasis-popup2.png)
+
+### 3)Clique em “CONCLUÍDO”.
+
+        #Aqui vem uma Imagem(oasis-popup3.png)
+
+
+Após isso refaça os passos para abrir um chamado e pronto!!!!
+
+
+Problema solucionado.
+
 
