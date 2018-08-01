@@ -23,8 +23,27 @@ Vamos começar!!
 
 ## 4) Escolha a opção “SUPORTE-ATENDIMENTO”:  
 ![chamado-oasis4](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/chamado_oasis/chamado-oasis4.png) 
-**OBS:** Após clicar em Suporte-Atendimento não apareceu nada? Tente usar o tutorial de [como corrigir erro de Spam no OASIS.](https://github.com/SBCoaching/sbcoaching.github.io/wiki/Infra).  É um procedimento muito rápido e simples. 
+**OBS:** Após clicar em Suporte-Atendimento não apareceu nada? Tente usar o tutorial de [como corrigir erro de Spam no OASIS.](https://github.com/SBCoaching/sbcoaching.github.io/wiki/Infra)  É um procedimento muito rápido e simples. 
 ***  
 
-## 
+## 5) Na nova janela que abriu selecione a opção “+NOVO CHAMADO”:  
+![chamado-oasis5](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/chamado_oasis/chamado-oasis5.png)  
+***  
+
+## 6) Preencha os dados necessários e clique em “ABRIR CHAMADO”:  
+![chamado-oasis6](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/chamado_oasis/chamado-oasis6.png)  
+
+### Campos a serem preenchidos:  
+  
+1)**Nome do Contato:** Esse campo não pode ser alterado;  
+2)**DDD Telefone Ramal:** Seu ramal ou o ramal do colega ao lado;
+3)**E-mail Principal:** Seu e-mail corporativo @sbcoaching.com.br;  
+4)**Produto:** Nesse campo você seleciona o setor que ficará responsável pelo seu chamado:  
+#### Os produtos mais usados são:  
+**INFRA:** Problemas relacionados aos computadores, internet, programas e afins;  
+**ADMINISTRAÇÃO:** Problemas relacionados à estrutura do prédio, limpeza, etc…;  
+**OASIS CRM:** Problemas relacionados ao OASIS;  
+Caso seu problema não seja referente e nenhum desses 3 itens, verifique com o seu supervisor qual categoria de PRODUTO seu chamado se enquadra melhor.
+5)**Andar:** É o andar onde está ocorrendo o problema;
+
 
