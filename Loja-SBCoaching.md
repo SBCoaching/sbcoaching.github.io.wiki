@@ -63,12 +63,12 @@ Complete os seguintes campos obrigatórios em **General Information**
 
 5. Clique em **Save**
 
-# Como Trocar o logo e a mensagem de boas vindas
+### Como Trocar o logo e a mensagem de boas vindas
 
 1. Abra o painel de administração e acesse **Content->Design->Configuration->Selecione a loja instalada**
-[scoe]
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/scope.jpg)
 2. Clique em **Header**
-[upload_logo2]
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/upload_logo2.jpg)
 * Em **Logo Image**: Clique em **Browse** para fazer o upload da imagem
 * É possível configurar as dimensões em **Logo Image Width, Logo Image Height**
 * Insira um texto em **Logo Image Alt**
@@ -77,10 +77,62 @@ Complete os seguintes campos obrigatórios em **General Information**
 * Clique em **Save Configuration** para concluir a edição
 
 
-# Como adicionar novos produtos
+### Como adicionar novos produtos
 
 1. Faça login no painel administrativo
 2. Vá em **Catalog->Products->Add Product**
 3. Certifique-se de preencher Product Name, SKU, Price - Estes são campos obrigatórios nesta aba
-[add_p12.jpg]
-Enable Product - Selecione Yes
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/add_p12.jpg)
+* **Enable Product **- Selecione Yes
+* **SKU **- Código de rastreio para utilização do estoque
+* **Tax Class** - A classe de taxa que será aplicada ao produto
+* **Quantity** - Quantidade em estoque
+* **Weight** - Peso do produto
+* **Categories** - Categorias relacionadas ao produto
+4. Preencha os itens em **Search Engine Optimization (SEO)** do novo produto ao clicar nesta opção você verá:
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/search_engine2.jpg)
+* Se achar necessário, adicione um novo atributo preenchendo a opção **Add Attribute**
+5. Salve clicando em **Save**
+
+### Configurar desconto em Produtos
+
+1. Vá em **Products->Catalog**
+2. Busque pelo produto e em **Price** clique em **Advanced Pricing**
+![](https://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_special21.jpg)
+* Aparecerá
+  * ![](http://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_special2.jpg)
+    * Em **Special Price:** Configure para o produto
+    * Em **Specia Price From:** Escolha a data em que este preço iniciará
+    * Em **To:** escolha a data final para este preço com desconto
+3. Ao terminar clique em **Done**
+4. Para concluir selecione **Save**
+
+### Como configurar Produtos Relacionados (Related Products) e Sugestões de Produtos Agregados (Upselling)
+
+1. Faça login no painel administrativo da loja
+2. Vá em **Products->Catalog**
+3. Busque pelo produto
+4. Clique em **Related Products, Up-Sells, and Cross-Sells**
+![](http://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_related12.jpg)
+* Em **Related Products:** Clique em **Add Related Products** para adicionar produtos
+* Em **Up-Sell Products:** Clique em **Add Up-Sell Products** para adicionar produtos
+* Em **Cross-Sell Products:** Selecione **Cross-Sell Products** para adcionar produtos
+
+5. Ao selecionar alguma destas opções, uma tela semelhante à esta será, mostrada
+![](http://sbcoaching-virginia.s3.amazonaws.com/img/imagens-manual-loja-virtual/set_related22.jpg)
+
+6. Clique em **Add Selected Products** para adicionar os produtos
+7. Clique em **Save**
+
+### Editar os blocos estáticos
+
+Os blocos estáticos são os textos que estão marcados em preto na imagem que tem o mapeamento do template da loja
+
+#### Para editar um bloco estático, siga os passos abaixo
+1. Localize na imagem o nome do bloco que deseja alterar
+2. Acesse o painel administrativo
+3. Vá em **Content->Blocks**
+4. Na barra de busca, digite o nome do bloco
+5. na coluna **Action->** Clique em **Select->Edit**
+6. Faça as alterações necessárias
+7. Clique em **Save**
