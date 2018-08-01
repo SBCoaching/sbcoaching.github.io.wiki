@@ -23,7 +23,7 @@ Vamos começar!!
 
 ## 4) Escolha a opção “SUPORTE-ATENDIMENTO”:  
 ![chamado-oasis4](https://sbcoaching-virginia.s3.amazonaws.com/img/sbcoaching/infra/chamado_oasis/chamado-oasis4.png) 
-**OBS:** Após clicar em Suporte-Atendimento não apareceu nada? Tente usar o tutorial de como corrigir erro de Spam no OASIS. É um procedimento muito rápido e simples. 
+**OBS:** Após clicar em Suporte-Atendimento não apareceu nada? Tente usar o tutorial de  É um procedimento muito rápido e simples. 
 ***  
 
 ## 
