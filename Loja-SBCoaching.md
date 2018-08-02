@@ -175,3 +175,13 @@ Na aba **MAIN** a configuração é realizada da seguinte maneira
     * **Show link on category:** Se você quer que a categira não mostre o link, desmarque a categoria em Show link on category
   * **Effects: **Selecione o tipo de efeito
   * Clique em **Save Block** para registrar suas alterações
+
+### Como Editar Links no Megamenu
+[ex_menu_links1.jpg]
+
+Faça login no Magento admin
+Vá para **Content->Elements->Blocks->Menu Links** (has **ID: pt_menu_links**)
+**Em Action:** Selecione **Edit**=> Configure de acordo com o que quiser
+Clique em Save Block
+
+
