@@ -136,3 +136,42 @@ Os blocos estáticos são os textos que estão marcados em preto na imagem que t
 5. na coluna **Action->** Clique em **Select->Edit**
 6. Faça as alterações necessárias
 7. Clique em **Save**
+
+## Configurar o Megamenu
+
+O plugin Megamenu dá a habilidade de cirar um grande menu com links em todas as páginas, não apenas com textos, mas também com imagens e vídeos.
+
+### Mostrar o Megamenu
+Após a instalação do tema, O Megamenu não estará ativo. para realizar isso por favor siga os passos abaixo.
+
+1. Loge no Magento admin
+2. Acesse **PlazaThemes->Megamenu->Manage Megamenu**
+3. Habilite e configure o Megamenu
+* **Enable Module:** Selecione **Yes** para habilitar
+* **Show home Page:** mostra ou não na Homepage
+* **New:** Se achar necessário insira um texto
+* **Hot:** Configure um texto
+* **Show Level:** Configure o limite de links que o usuário poderá ver no menu de navegação
+* **Number Columns:** Número de colunas das subcategorias
+* **Items Show:** Configure o número de itens que serão mostrados no Megamenu
+[admin_menu2.jpg]
+
+Na aba **MAIN** a configuração é realizada da seguinte maneira
+
+[admin_menu3.jpg]
+
+* **Category, Custommer Link, CMS Page:** Você pode mostrar as categorias, links e páginas cms no **Megamenu**
+
+  * Para mostrar categorias, links e páginas cms siga os passos abaixo
+
+    * Login no Magento Admin
+    * **PlazaThemes->Megamenu->Menage Megamenu->Main**
+    * Em **Category, Custommer Link, CMS Page:** selecione a categoria, link e a página cms  que você gostaria de mostrar
+    * Clique em **Add->Save block**
+
+  * Também é possível mudar a posição das categorias utilizando as setas para cima e para baixo.
+
+    * Para remover algura categira, link ou página cms, apenas **Selecione a categoria** -> clique em **Remove **e **Save Block**
+    * **Show link on category:** Se você quer que a categira não mostre o link, desmarque a categoria em Show link on category
+    * **Effects: **Selecione o tipo de efeito
+    * Clique em **Save Block** para registrar suas alterações
