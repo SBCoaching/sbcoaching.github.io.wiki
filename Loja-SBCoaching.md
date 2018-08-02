@@ -173,5 +173,5 @@ Na aba **MAIN** a configuração é realizada da seguinte maneira
 
     * Para remover algura categira, link ou página cms, apenas **Selecione a categoria** -> clique em **Remove **e **Save Block**
     * **Show link on category:** Se você quer que a categira não mostre o link, desmarque a categoria em Show link on category
-    * **Effects: **Selecione o tipo de efeito
-    * Clique em **Save Block** para registrar suas alterações
+  * **Effects: **Selecione o tipo de efeito
+  * Clique em **Save Block** para registrar suas alterações
